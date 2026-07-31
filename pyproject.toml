@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pop-rag"
+version = "1.0.0"
+description = "PoP-RAG: training-free retrieval for knowledge-graph question answering"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy",
+    "scipy",
+    "pyarrow",
+]
+
+[project.optional-dependencies]
+# Retrieval needs an encoder; inference and evaluation do not.
+retrieval = ["sentence-transformers", "torch"]
+# Pulling published predictions for evaluation/evaluate.py.
+hub = ["huggingface_hub"]
+
+[project.scripts]
+poprag-infer = "poprag.inference:main"
+poprag-eval = "evaluation.evaluate:main"
+
+[tool.setuptools]
+packages = ["poprag", "evaluation"]

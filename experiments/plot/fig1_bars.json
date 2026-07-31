@@ -1,0 +1,67 @@
+{
+  "cwq": {
+    "PoP-RAG (K=15)": {
+      "coverage": 71.11,
+      "hit": 67.32,
+      "avg_input_tokens": 1762.6
+    },
+    "GNN-RAG": {
+      "coverage": 67.8,
+      "hit": 62.28,
+      "avg_input_tokens": 546.1
+    },
+    "GNN-RAG+RA": {
+      "coverage": 76.78,
+      "hit": 65.08,
+      "avg_input_tokens": 1135.9
+    },
+    "GCR": {
+      "coverage": 67.6,
+      "hit": 63.86,
+      "avg_input_tokens": 220.5
+    },
+    "SubgraphRAG": {
+      "coverage": 75.16,
+      "hit": 60.1,
+      "avg_input_tokens": 1832.7
+    },
+    "KARPA": {
+      "coverage": null,
+      "hit": null,
+      "avg_input_tokens": null
+    }
+  },
+  "webqsp": {
+    "PoP-RAG (K=15)": {
+      "coverage": 88.14,
+      "hit": 84.15,
+      "avg_input_tokens": 1451.6
+    },
+    "GNN-RAG": {
+      "coverage": 83.17,
+      "hit": 83.05,
+      "avg_input_tokens": 303.3
+    },
+    "GNN-RAG+RA": {
+      "coverage": 92.26,
+      "hit": 87.35,
+      "avg_input_tokens": 564.7
+    },
+    "GCR": {
+      "coverage": 92.08,
+      "hit": 89.37,
+      "avg_input_tokens": 198.8
+    },
+    "SubgraphRAG": {
+      "coverage": 93.55,
+      "hit": 86.06,
+      "avg_input_tokens": 1939.3
+    },
+    "KARPA": {
+      "coverage": null,
+      "hit": null,
+      "avg_input_tokens": null
+    }
+  },
+  "_note": "Per method: Table 1 Hit, answer coverage, and mean input tokens on the full test set (CWQ 3531, WebQSP 1628)."
+}
