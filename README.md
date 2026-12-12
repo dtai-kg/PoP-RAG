@@ -1,14 +1,20 @@
-# PoP-RAG: Code and Data Supplement (AAAI 2027 submission)
+# PoP-RAG: Reasoning-Path Retrieval as Path Optimization via Graph Propagation
 
-*Anonymous repository for double-blind review.*
+Official code and data for the paper *PoP-RAG: Reasoning-Path Retrieval as Path
+Optimization via Graph Propagation*, accepted at AAAI 2027. The technical supplement is at
+[`docs/technical_supplement.pdf`](docs/technical_supplement.pdf).
 
 Training-free, LLM-free retrieval of reasoning paths for knowledge-graph question
 answering, cast as path optimization via graph propagation. Contains the method, the
 evaluation harness, one script per reported number, and the retrieval and LLM-reasoner
 outputs to recompute the reported numbers.
 
+![PoP-RAG overview: weighted graph construction, optimal path discovery via propagation, and compensatory neighborhood expansion, on the question "What movie written by Mark Bomback was Kim Richards in?"](docs/figure2.png)
+
+*Figure 2 of the paper: the three steps of PoP-RAG on an example question.*
+
 ```
-unzip PoP-RAG.zip
+git clone https://github.com/dtai-kg/PoP-RAG.git
 cd PoP-RAG
 ```
 
@@ -35,6 +41,7 @@ evaluation/     evaluate.py (the scorer), metrics.py (the single Hit/F1 caliber)
                 coverage/   (paired-conversion and coverage analyses)
 experiments/    one runner per table / figure (analysis/, main_table/, plot/) + slurm_reasoner.sbatch
 examples/       one worked question, end to end, with no data and no model download
+docs/           technical_supplement.pdf (the paper's technical supplement), figure2.{pdf,png} (method overview)
 ```
 
 --------------------------------------------------------------------------------
